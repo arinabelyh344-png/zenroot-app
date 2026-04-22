@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:background="#E2D5C4">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/intent_info_title"
+        android:textSize="20sp"
+        android:textColor="#6B4E3D"
+        android:gravity="center"
+        android:textStyle="bold"
+        android:layout_marginBottom="20dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/intent_calm"
+        android:textSize="16sp"
+        android:textColor="#8B9A7A"
+        android:textStyle="bold"
+        android:layout_marginBottom="4dp"/>
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/intent_calm_desc"
+        android:textSize="13sp"
+        android:textColor="#6B4E3D"
+        android:layout_marginBottom="12dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/intent_energy"
+        android:textSize="16sp"
+        android:textColor="#8B9A7A"
+        android:textStyle="bold"
+        android:layout_marginBottom="4dp"/>
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/intent_energy_desc"
+        android:textSize="13sp"
+        android:textColor="#6B4E3D"
+        android:layout_marginBottom="12dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/intent_gratitude"
+        android:textSize="16sp"
+        android:textColor="#8B9A7A"
+        android:textStyle="bold"
+        android:layout_marginBottom="4dp"/>
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/intent_gratitude_desc"
+        android:textSize="13sp"
+        android:textColor="#6B4E3D"
+        android:layout_marginBottom="12dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/intent_forgiveness"
+        android:textSize="16sp"
+        android:textColor="#8B9A7A"
+        android:textStyle="bold"
+        android:layout_marginBottom="4dp"/>
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/intent_forgiveness_desc"
+        android:textSize="13sp"
+        android:textColor="#6B4E3D"
+        android:layout_marginBottom="12dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/intent_self_love"
+        android:textSize="16sp"
+        android:textColor="#8B9A7A"
+        android:textStyle="bold"
+        android:layout_marginBottom="4dp"/>
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/intent_self_love_desc"
+        android:textSize="13sp"
+        android:textColor="#6B4E3D"
+        android:layout_marginBottom="20dp"/>
+
+    <Button
+        android:id="@+id/closeButton"
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:text="@string/intent_close_button"
+        android:backgroundTint="#A3C9A8"
+        android:textColor="#FFFFFF"/>
+
+</LinearLayout>

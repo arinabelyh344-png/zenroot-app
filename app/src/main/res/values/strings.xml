@@ -1,0 +1,43 @@
+<resources>
+    <string name="app_name">ZenRoot</string>
+    <string name="statistics">Статистика</string>
+    <string name="calendar">Календарь</string>
+    <string name="meditation_time">Время медитации</string>
+    <string name="streak_days">Дней подряд</string>
+    <string name="streak_days_format">Дней подряд: %d</string>
+    <string name="streak_default">Дней подряд: 0</string>
+    <string name="infinity_symbol">∞</string>
+    <string name="zero_time">00:00</string>
+    <string name="select_time_message">Выберите время медитации</string>
+    <string name="meditation_complete">Медитация завершена</string>
+    <string name="meditation_complete_minutes">Медитация завершена! +%d минут</string>
+    <string name="notification_channel_name">ZenRoot Медитации</string>
+    <string name="loading_quote">Загрузка цитаты...</string>
+    <string name="intent_today">Намерение на сегодня</string>
+    <string name="duration_label">Длительность (минуты)</string>
+    <string name="nature_sounds_label">Звуки природы</string>
+    <string name="menu_description">Меню</string>
+    <string name="breathing_circle_desc">Дыхательный круг</string>
+
+    <!-- Dialog intent info -->
+    <string name="intent_info_title">Значение намерений</string>
+    <string name="intent_calm">Спокойствие</string>
+    <string name="intent_calm_desc">Найти тишину внутри, отпустить тревоги</string>
+    <string name="intent_energy">Энергия</string>
+    <string name="intent_energy_desc">Пробудить внутренние силы, зарядиться</string>
+    <string name="intent_gratitude">Благодарность</string>
+    <string name="intent_gratitude_desc">Заметить хорошее, ценить моменты</string>
+    <string name="intent_forgiveness">Прощение</string>
+    <string name="intent_forgiveness_desc">Отпустить обиды, принять себя</string>
+    <string name="intent_self_love">Любовь к себе</string>
+    <string name="intent_self_love_desc">Забота, принятие, нежность к себе</string>
+    <string name="intent_close_button">Понятно</string>
+
+    <!-- Calendar -->
+    <string name="prev_month">◀</string>
+    <string name="next_month">▶</string>
+    <string name="default_month">Апрель 2026</string>
+    <string name="calendar_colors_title">Цвета дней:</string>
+    <string name="no_meditation">Нет медитации</string>
+    <string name="back_to_main">На главную</string>
+</resources>

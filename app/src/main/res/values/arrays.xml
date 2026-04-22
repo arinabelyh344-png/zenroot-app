@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="sounds">
+        <item>Лес</item>
+        <item>Дождь</item>
+        <item>Костёр</item>
+        <item>Океан</item>
+        <item>Без звука</item>
+    </string-array>
+
+    <string-array name="intents">
+        <item>Спокойствие</item>
+        <item>Энергия</item>
+        <item>Благодарность</item>
+        <item>Прощение</item>
+        <item>Любовь к себе</item>
+    </string-array>
+
+    <string-array name="time_options">
+        <item>5 минут</item>
+        <item>10 минут</item>
+        <item>15 минут</item>
+        <item>20 минут</item>
+        <item>Без ограничений</item>
+    </string-array>
+</resources>
